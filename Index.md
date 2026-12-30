@@ -9,3 +9,6 @@ All solved problems organized by pattern/category.
 
 ## Hashset
 - [Happy Number](./LeetCode/Easy/Happy%20Number) - *Easy*
+
+## Matrix
+- [Set Matrix Zeroes](./LeetCode/Medium/Set%20Matrix%20Zeroes) - *Medium*
