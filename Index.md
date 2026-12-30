@@ -11,4 +11,5 @@ All solved problems organized by pattern/category.
 - [Happy Number](./LeetCode/Easy/Happy%20Number) - *Easy*
 
 ## Matrix
+- [Reshape the Matrix](./LeetCode/Easy/Reshape%20the%20Matrix) - *Easy*
 - [Set Matrix Zeroes](./LeetCode/Medium/Set%20Matrix%20Zeroes) - *Medium*
