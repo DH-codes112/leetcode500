@@ -14,3 +14,6 @@ All solved problems organized by pattern/category.
 - [Convert 1D Array Into 2D Array](./LeetCode/Easy/Convert%201D%20Array%20Into%202D%20Array) - *Easy*
 - [Reshape the Matrix](./LeetCode/Easy/Reshape%20the%20Matrix) - *Easy*
 - [Set Matrix Zeroes](./LeetCode/Medium/Set%20Matrix%20Zeroes) - *Medium*
+
+## Uncategorized
+- [Maximum Difference Between Increasing Elements](./LeetCode/Easy/Maximum%20Difference%20Between%20Increasing%20Elements) - *Easy*
