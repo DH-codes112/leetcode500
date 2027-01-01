@@ -18,3 +18,6 @@ All solved problems organized by pattern/category.
 ## Uncategorized
 - [Find Center of Star Graph](./LeetCode/Easy/Find%20Center%20of%20Star%20Graph) - *Easy*
 - [Maximum Difference Between Increasing Elements](./LeetCode/Easy/Maximum%20Difference%20Between%20Increasing%20Elements) - *Easy*
+
+## Binary Search
+- [First Bad Version](./LeetCode/Easy/First%20Bad%20Version) - *Easy*
