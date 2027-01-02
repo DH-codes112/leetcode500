@@ -8,6 +8,7 @@ All solved problems organized by pattern/category.
 - [Word Pattern](./LeetCode/Easy/Word%20Pattern) - *Easy*
 
 ## Hashset
+- [Second Largest Digit in a String](./LeetCode/Easy/Second%20Largest%20Digit%20in%20a%20String) - *Easy*
 - [Happy Number](./LeetCode/Easy/Happy%20Number) - *Easy*
 
 ## Matrix
